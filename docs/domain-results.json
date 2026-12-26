@@ -1,0 +1,110 @@
+[
+  {
+    "name": "18 distinct fixtures and annual spend",
+    "status": "PASSED"
+  },
+  {
+    "name": "Normalized duplicate name and country",
+    "status": "PASSED"
+  },
+  {
+    "name": "Weight sum and independently calculated V001 score",
+    "status": "PASSED"
+  },
+  {
+    "name": "All threshold boundaries",
+    "status": "PASSED"
+  },
+  {
+    "name": "Restricted data and criticality expand scope",
+    "status": "PASSED"
+  },
+  {
+    "name": "All seeded mandatory gaps are identified and referenced",
+    "status": "PASSED"
+  },
+  {
+    "name": "Expired insurance blocks even with verified flag",
+    "status": "PASSED"
+  },
+  {
+    "name": "Missing and unsupported MET remain UNKNOWN",
+    "status": "PASSED"
+  },
+  {
+    "name": "Contradictory evidence at 80% still blocks",
+    "status": "PASSED"
+  },
+  {
+    "name": "Control deduplication, cap and absent tested controls",
+    "status": "PASSED"
+  },
+  {
+    "name": "Concentration strictly above 60%",
+    "status": "PASSED"
+  },
+  {
+    "name": "Leap-year deadline, overdue, today and future",
+    "status": "PASSED"
+  },
+  {
+    "name": "Invalid policy rejected and new threshold changes classification",
+    "status": "PASSED"
+  },
+  {
+    "name": "Valid reviewer decision and reason required",
+    "status": "PASSED"
+  },
+  {
+    "name": "Missing, previous policy and stale assessments blocked",
+    "status": "PASSED"
+  },
+  {
+    "name": "Failed evidence and unauthorized roles cannot approve",
+    "status": "PASSED"
+  },
+  {
+    "name": "Administrator only exception and policy kill switch",
+    "status": "PASSED"
+  },
+  {
+    "name": "Disallowed model actions, unknown vendors, mismatched contracts and extra fields",
+    "status": "PASSED"
+  },
+  {
+    "name": "Known structured output accepted using mocked response",
+    "status": "PASSED"
+  },
+  {
+    "name": "Unknown citations, changed clauses and unsupported actions rejected",
+    "status": "PASSED"
+  },
+  {
+    "name": "Malformed JSON and network errors fall back",
+    "status": "PASSED"
+  },
+  {
+    "name": "401, 403, 429 and 5xx handling with bounded retry",
+    "status": "PASSED"
+  },
+  {
+    "name": "Missing credential returns local analysis without network",
+    "status": "PASSED"
+  },
+  {
+    "name": "Paired gender and age changes leave scores identical",
+    "status": "PASSED"
+  },
+  {
+    "name": "Paired ethnicity and religion changes leave scores identical",
+    "status": "PASSED"
+  },
+  {
+    "name": "Audit ordering, previous hash and mutation detection",
+    "status": "PASSED"
+  },
+  {
+    "name": "Quoted CSV export with formula protection and embedded quotes",
+    "status": "PASSED"
+  }
+]

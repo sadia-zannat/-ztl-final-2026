@@ -1,0 +1,332 @@
+{
+  "environment": "Local Chromium · synthetic data · no model key",
+  "domain": [
+    {
+      "name": "18 distinct fixtures and annual spend",
+      "status": "PASSED"
+    },
+    {
+      "name": "Normalized duplicate name and country",
+      "status": "PASSED"
+    },
+    {
+      "name": "Weight sum and independently calculated V001 score",
+      "status": "PASSED"
+    },
+    {
+      "name": "All threshold boundaries",
+      "status": "PASSED"
+    },
+    {
+      "name": "Restricted data and criticality expand scope",
+      "status": "PASSED"
+    },
+    {
+      "name": "All seeded mandatory gaps are identified and referenced",
+      "status": "PASSED"
+    },
+    {
+      "name": "Expired insurance blocks even with verified flag",
+      "status": "PASSED"
+    },
+    {
+      "name": "Missing and unsupported MET remain UNKNOWN",
+      "status": "PASSED"
+    },
+    {
+      "name": "Contradictory evidence at 80% still blocks",
+      "status": "PASSED"
+    },
+    {
+      "name": "Control deduplication, cap and absent tested controls",
+      "status": "PASSED"
+    },
+    {
+      "name": "Concentration strictly above 60%",
+      "status": "PASSED"
+    },
+    {
+      "name": "Leap-year deadline, overdue, today and future",
+      "status": "PASSED"
+    },
+    {
+      "name": "Invalid policy rejected and new threshold changes classification",
+      "status": "PASSED"
+    },
+    {
+      "name": "Valid reviewer decision and reason required",
+      "status": "PASSED"
+    },
+    {
+      "name": "Missing, previous policy and stale assessments blocked",
+      "status": "PASSED"
+    },
+    {
+      "name": "Failed evidence and unauthorized roles cannot approve",
+      "status": "PASSED"
+    },
+    {
+      "name": "Administrator only exception and policy kill switch",
+      "status": "PASSED"
+    },
+    {
+      "name": "Disallowed model actions, unknown vendors, mismatched contracts and extra fields",
+      "status": "PASSED"
+    },
+    {
+      "name": "Known structured output accepted using mocked response",
+      "status": "PASSED"
+    },
+    {
+      "name": "Unknown citations, changed clauses and unsupported actions rejected",
+      "status": "PASSED"
+    },
+    {
+      "name": "Malformed JSON and network errors fall back",
+      "status": "PASSED"
+    },
+    {
+      "name": "401, 403, 429 and 5xx handling with bounded retry",
+      "status": "PASSED"
+    },
+    {
+      "name": "Missing credential returns local analysis without network",
+      "status": "PASSED"
+    },
+    {
+      "name": "Paired gender and age changes leave scores identical",
+      "status": "PASSED"
+    },
+    {
+      "name": "Paired ethnicity and religion changes leave scores identical",
+      "status": "PASSED"
+    },
+    {
+      "name": "Audit ordering, previous hash and mutation detection",
+      "status": "PASSED"
+    },
+    {
+      "name": "Quoted CSV export with formula protection and embedded quotes",
+      "status": "PASSED"
+    }
+  ],
+  "routes": [
+    {
+      "path": "/",
+      "marker": "Know your vendors.",
+      "directAndRefresh": true,
+      "status": "PASSED"
+    },
+    {
+      "path": "/app",
+      "marker": "Vendor overview",
+      "directAndRefresh": true,
+      "status": "PASSED"
+    },
+    {
+      "path": "/demo-user",
+      "marker": "Procurement walkthrough",
+      "directAndRefresh": true,
+      "status": "PASSED"
+    },
+    {
+      "path": "/demo-admin",
+      "marker": "Administrator walkthrough",
+      "directAndRefresh": true,
+      "status": "PASSED"
+    },
+    {
+      "path": "/features",
+      "marker": "F10 · Audit and export.",
+      "directAndRefresh": true,
+      "status": "PASSED"
+    },
+    {
+      "path": "/admin",
+      "marker": "Approval controls",
+      "directAndRefresh": true,
+      "status": "PASSED"
+    },
+    {
+      "path": "/data",
+      "marker": "Evidence lineage",
+      "directAndRefresh": true,
+      "status": "PASSED"
+    },
+    {
+      "path": "/security",
+      "marker": "Security & responsible AI",
+      "directAndRefresh": true,
+      "status": "PASSED"
+    },
+    {
+      "path": "/architecture",
+      "marker": "Application architecture",
+      "directAndRefresh": true,
+      "status": "PASSED"
+    },
+    {
+      "path": "/presentation",
+      "marker": "01 / 10",
+      "directAndRefresh": true,
+      "status": "PASSED"
+    },
+    {
+      "path": "/pitchdeck",
+      "marker": "01 / 12",
+      "directAndRefresh": true,
+      "status": "PASSED"
+    },
+    {
+      "path": "/audit",
+      "marker": "Workspace events",
+      "directAndRefresh": true,
+      "status": "PASSED"
+    }
+  ],
+  "features": {
+    "F1": {
+      "name": "Create, normalize and block duplicate after reload",
+      "status": "PASSED"
+    },
+    "F2": {
+      "name": "Save assessment and verify component, coverage and references",
+      "status": "PASSED"
+    },
+    "F3": {
+      "name": "Questionnaire answers, gate change and expired evidence",
+      "status": "PASSED"
+    },
+    "F4": {
+      "name": "Analyze contract and inspect five cited clauses and notice date",
+      "status": "PASSED"
+    },
+    "F5": {
+      "name": "Approve eligible record and block expired evidence and officer",
+      "status": "PASSED"
+    },
+    "F6": {
+      "name": "Change three comparison selectors and verify financial and risk values",
+      "status": "PASSED"
+    },
+    "F7": {
+      "name": "Filter overdue, close follow-up and record renewal outcome",
+      "status": "PASSED"
+    },
+    "F8": {
+      "name": "Vendor-specific Copilot, citations, uncertainty and mode",
+      "status": "PASSED"
+    },
+    "F9": {
+      "name": "Reject invalid thresholds, save and reassess with new policy",
+      "status": "PASSED"
+    },
+    "F10": {
+      "name": "Filter, inspect, verify hashes and parse both downloads",
+      "status": "PASSED"
+    }
+  },
+  "checks": [
+    {
+      "name": "Walkthrough roles, tour link and reset",
+      "status": "PASSED"
+    },
+    {
+      "name": "Administrator exception with reason and evidence change reopening",
+      "status": "PASSED"
+    },
+    {
+      "name": "Data explorer filters, CSV and reference lookup",
+      "status": "PASSED"
+    },
+    {
+      "name": "Both decks, full navigation and projected arithmetic",
+      "status": "PASSED"
+    },
+    {
+      "name": "390px viewport across 12 routes and 8 workspace views",
+      "status": "PASSED"
+    },
+    {
+      "name": "Health endpoint and API input rejection",
+      "status": "PASSED"
+    },
+    {
+      "name": "No browser console, request or page errors",
+      "status": "PASSED"
+    }
+  ],
+  "errors": [],
+  "liveProvider": "NOT TESTED",
+  "browser": "143.0.7499.0",
+  "copilotMode": "RULE-BASED FALLBACK No model credential configured",
+  "generatedAt": "2026-12-26T11:25:25.937Z",
+  "productionCheck": {
+    "dateUTC": "2026-12-26",
+    "origin": "https://ztl-final-2026.vercel.app",
+    "context": "Before publication. GitHub write and Vercel team access both returned 403. No application files were published. Local results are independent of the existing deployment.",
+    "githubHead": "abaea75e99633e2f56014e2ea1c1a3ef59dcc58f",
+    "routes": [
+      {
+        "path": "/",
+        "httpStatus": 404,
+        "status": "FAILED"
+      },
+      {
+        "path": "/app",
+        "httpStatus": 404,
+        "status": "FAILED"
+      },
+      {
+        "path": "/demo-user",
+        "httpStatus": 404,
+        "status": "FAILED"
+      },
+      {
+        "path": "/demo-admin",
+        "httpStatus": 404,
+        "status": "FAILED"
+      },
+      {
+        "path": "/features",
+        "httpStatus": 404,
+        "status": "FAILED"
+      },
+      {
+        "path": "/admin",
+        "httpStatus": 404,
+        "status": "FAILED"
+      },
+      {
+        "path": "/data",
+        "httpStatus": 404,
+        "status": "FAILED"
+      },
+      {
+        "path": "/security",
+        "httpStatus": 404,
+        "status": "FAILED"
+      },
+      {
+        "path": "/architecture",
+        "httpStatus": 404,
+        "status": "FAILED"
+      },
+      {
+        "path": "/presentation",
+        "httpStatus": 404,
+        "status": "FAILED"
+      },
+      {
+        "path": "/pitchdeck",
+        "httpStatus": 404,
+        "status": "FAILED"
+      },
+      {
+        "path": "/audit",
+        "httpStatus": 404,
+        "status": "FAILED"
+      }
+    ]
+  }
+}

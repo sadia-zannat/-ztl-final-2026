@@ -1,0 +1,5 @@
+{
+  "name":"procureshield-ai","version":"1.0.0","private":true,"type":"module",
+  "engines":{"node":">=22"},
+  "scripts":{"start":"node tests/server.mjs","test":"node tests/domain.test.mjs && node tests/smoke-test.mjs"}
+}
